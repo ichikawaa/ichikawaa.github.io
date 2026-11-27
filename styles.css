@@ -227,6 +227,7 @@ h3 {
 
 .publication-item,
 .presentation-item,
+.award-item,
 .education-item {
   padding: 22px;
   border: 1px solid var(--border);
@@ -329,6 +330,7 @@ h3 {
 
   .publication-item,
   .presentation-item,
+  .award-item,
   .education-item {
     padding: 18px;
   }
